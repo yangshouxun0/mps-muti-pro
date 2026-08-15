@@ -1,4 +1,4 @@
 interface:
   display_name: "MPS Muti Pro"
-  short_description: "Segmented motion transfer with image approval before video generation"
+  short_description: "Quriov image-led motion transfer with image approval"
   default_prompt: "Use $mps-muti-pro to process this video folder with my model and garment images, then show me all target images for approval."

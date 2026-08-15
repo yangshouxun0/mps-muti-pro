@@ -11,7 +11,7 @@ import sys
 from config_utils import create_config_template, default_config_path, load_runninghub_config
 
 
-MCP_NAME = "openai-image"
+MCP_NAME = "quriov-image"
 
 
 def run(command: list[str], *, cwd: Path | None = None) -> subprocess.CompletedProcess[str]:
